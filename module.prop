@@ -1,0 +1,6 @@
+id=battery-logger
+name=Battery Logger
+version=1.0
+versionCode=1
+author=OpenClaw
+description=记录电量百分比变化及耗时
